@@ -1,0 +1,474 @@
+MEDIA TYPE,CONTENT TYPE,TIME_CATEGORY,MONTH,HOUR,DAY_OF_WEEK,IS_WEEKEND,HASTAG_COUNT,KEYWORD_LENGTH,ER_TARGET,ERR_TARGET
+Image,Greeting,Pagi Hari,1,8,0,0,2,10,High,High
+Video,Product Benefit,Pagi Hari,1,8,1,0,4,12,High,Medium
+Image,Promotion,Pagi Hari,1,8,2,0,4,6,Low,Medium
+Image,Product Benefit,Pagi Hari,1,10,3,0,5,12,Low,Medium
+Video,Security Awareness,Menjelang Petang,1,18,3,0,5,7,High,High
+Video,Security Awareness,Menjelang Petang,1,18,3,0,5,7,High,Medium
+Video,Security Awareness,Menjelang Petang,1,18,3,0,6,13,High,Medium
+Video,Product Benefit,Siang Hari,1,11,4,0,5,12,High,High
+Image,Promotion,Pagi Hari,1,8,1,0,3,15,Low,Low
+Image,Promotion,Pagi Hari,1,8,2,0,5,3,Low,Medium
+Video,Product Benefit,Pagi Hari,1,8,3,0,5,12,Medium,High
+Image,Product Benefit,Pagi Hari,1,8,4,0,4,12,Medium,High
+Image,Product Benefit,Pagi Hari,1,8,5,1,4,12,Low,Medium
+Image,Promotion,Pagi Hari,1,8,6,1,4,15,Low,Medium
+Image,Promotion,Pagi Hari,1,9,0,0,5,3,Low,Medium
+Image,Product Benefit,Pagi Hari,1,8,2,0,2,10,Medium,Medium
+Image,Promotion,Pagi Hari,1,8,3,0,5,6,Low,Low
+Image,Product Benefit,Pagi Hari,1,8,4,0,5,12,Low,Medium
+Video,Promotion,Pagi Hari,1,8,5,1,5,3,Low,Medium
+Image,Financial Education,Pagi Hari,1,8,6,1,4,8,Low,Medium
+Image,Product Benefit,Pagi Hari,1,8,0,0,6,14,Low,High
+Video,Promotion,Pagi Hari,1,9,1,0,5,6,High,High
+Image,Product Benefit,Pagi Hari,1,8,3,0,4,12,Low,Medium
+Image,Undian,Sore Hari,1,17,3,0,4,7,High,Medium
+Image,Information,Malam Hari,1,19,3,0,4,19,Medium,Low
+Video,Promotion,Pagi Hari,1,8,4,0,5,6,Low,Medium
+Image,Promotion,Pagi Hari,1,8,5,1,4,7,Low,Medium
+Image,Security Awareness,Pagi Hari,1,8,6,1,4,13,Low,Medium
+Image,Product Benefit,Pagi Hari,1,8,0,0,3,10,Low,Medium
+Image,Undian,Pagi Hari,1,8,0,0,4,7,Medium,Medium
+Image,Product Benefit,Sore Hari,1,15,0,0,5,9,Low,Low
+Image,Product Benefit,Pagi Hari,1,9,1,0,5,10,Low,Medium
+Video,Product Benefit,Pagi Hari,2,9,3,0,4,3,Low,Medium
+Image,Product Benefit,Pagi Hari,2,9,3,0,4,12,Low,Low
+Video,Promotion,Pagi Hari,2,8,4,0,4,3,Low,Low
+Image,Product Benefit,Pagi Hari,2,8,5,1,3,15,Low,Medium
+Image,Product Benefit,Pagi Hari,2,8,6,1,4,12,Low,Medium
+Image,Product Benefit,Pagi Hari,2,10,0,0,4,6,Low,Low
+Video,Product Benefit,Pagi Hari,2,8,1,0,5,12,High,High
+Video,Promotion,Pagi Hari,2,8,3,0,4,3,Low,Medium
+Image,Product Benefit,Pagi Hari,2,8,4,0,4,6,Low,Low
+Video,Product Benefit,Pagi Hari,2,8,5,1,5,12,Low,Low
+Video,Product Benefit,Pagi Hari,2,8,6,1,5,12,High,High
+Image,Undian,Pagi Hari,2,9,3,0,5,7,Medium,Medium
+Image,Promotion,Pagi Hari,2,8,4,0,4,3,Low,Low
+Image,Product Benefit,Pagi Hari,2,8,5,1,4,4,Low,Low
+Video,Security Awareness,Siang Hari,2,12,0,0,1,13,Low,Low
+Video,Promotion,Sore Hari,2,16,1,0,2,9,Low,Low
+Image,Promotion,Pagi Hari,2,8,2,0,5,6,Low,Low
+Image,Promotion,Pagi Hari,2,8,4,0,4,3,Low,Low
+Video,Promotion,Siang Hari,2,12,4,0,4,8,Medium,High
+Video,Product Benefit,Pagi Hari,2,8,5,1,5,12,Medium,Medium
+Image,Literasi Education,Pagi Hari,2,8,1,0,4,10,High,High
+Image,Security Awareness,Siang Hari,2,12,3,0,1,13,High,High
+Image,Product Benefit,Pagi Hari,3,8,5,1,3,12,Low,Medium
+Image,Product Benefit,Pagi Hari,3,8,6,1,5,12,Low,Medium
+Image,Product Benefit,Pagi Hari,3,8,2,0,8,15,Medium,High
+Image,Product Benefit,Pagi Hari,3,8,3,0,6,12,High,High
+Image,Product Benefit,Pagi Hari,3,8,4,0,6,14,Low,Medium
+Image,Product Benefit,Pagi Hari,3,8,5,1,5,12,Low,Medium
+Image,Greeting,Pagi Hari,3,10,5,1,3,19,Low,Low
+Image,Product Benefit,Pagi Hari,3,8,6,1,3,10,Low,Low
+Image,Undian,Pagi Hari,3,8,0,0,5,7,Medium,Medium
+Image,Financial Education,Pagi Hari,3,8,1,0,3,15,Low,Medium
+Image,Product Benefit,Pagi Hari,3,8,2,0,4,12,Low,Medium
+Image,Promotion,Sore Hari,3,16,2,0,4,14,Low,Medium
+Image,Product Benefit,Pagi Hari,3,8,3,0,3,15,Medium,High
+Video,Security Awareness,Malam Hari,3,19,4,0,4,13,Medium,Low
+Video,Product Benefit,Pagi Hari,3,10,5,1,2,10,Low,Low
+Image,Undian,Pagi Hari,3,8,6,1,5,7,Low,Medium
+Image,Promotion,Pagi Hari,3,8,1,0,5,8,Medium,High
+Video,Greeting,Sore Hari,3,14,2,0,11,17,High,High
+Image,Literasi Education,Sore Hari,3,16,3,0,13,17,High,High
+Image,Greeting,Pagi Hari,3,8,4,0,6,17,Medium,High
+Video,Product Benefit,Pagi Hari,3,8,5,1,5,12,Low,Medium
+Image,Undian,Pagi Hari,3,8,6,1,5,7,Low,Medium
+Image,Financial Education,Pagi Hari,3,9,0,0,5,18,Low,High
+Image,Information,Pagi Hari,3,8,1,0,3,22,High,Medium
+Image,Undian,Pagi Hari,3,8,2,0,5,7,Low,Medium
+Image,Product Benefit,Pagi Hari,3,8,3,0,4,4,Medium,Medium
+Image,Promotion,Pagi Hari,3,8,4,0,5,8,Low,High
+Image,Product Benefit,Pagi Hari,3,8,5,1,4,10,Low,Low
+Image,Undian,Pagi Hari,3,8,6,1,5,7,Low,Medium
+Image,Security Awareness,Sore Hari,4,15,0,0,4,13,Medium,High
+Image,Product Benefit,Sore Hari,4,15,1,0,4,8,Low,Medium
+Video,Product Benefit,Siang Hari,4,11,2,0,5,12,Low,Low
+Video,Event & Sponsorship,Pagi Hari,4,9,3,0,5,14,High,High
+Image,Promotion,Pagi Hari,4,8,4,0,4,14,Low,Low
+Image,Promotion,Sore Hari,4,16,4,0,5,3,Medium,Medium
+Image,Product Benefit,Pagi Hari,4,8,5,1,4,10,Low,Medium
+Image,Financial Education,Pagi Hari,4,8,0,0,6,18,Medium,High
+Image,Greeting,Pagi Hari,4,8,1,0,5,12,Low,High
+Image,Promotion,Pagi Hari,4,8,4,0,5,8,Medium,High
+Image,Product Benefit,Pagi Hari,4,8,5,1,6,8,Low,High
+Image,Undian,Pagi Hari,4,8,6,1,5,7,Medium,High
+Image,Promotion,Pagi Hari,4,10,1,0,4,4,High,High
+Image,Security Awareness,Pagi Hari,4,9,4,0,4,10,Medium,High
+Image,Undian,Pagi Hari,4,9,6,1,5,7,High,High
+Image,Product Benefit,Pagi Hari,4,9,1,0,5,12,Medium,High
+Image,Promotion,Pagi Hari,4,10,4,0,5,11,Medium,Medium
+Image,Promotion,Pagi Hari,4,8,5,1,5,15,Low,Medium
+Image,Product Benefit,Pagi Hari,4,8,0,0,5,3,Medium,Low
+Image,Financial Education,Pagi Hari,4,8,1,0,3,15,Low,High
+Image,Quiz,Pagi Hari,5,8,2,0,4,15,Medium,Medium
+Image,Promotion,Sore Hari,5,16,2,0,3,9,Low,Low
+Image,Product Benefit,Pagi Hari,5,8,3,0,4,4,Medium,Medium
+Image,Promotion,Sore Hari,5,14,0,0,5,3,Low,Low
+Image,Product Benefit,Siang Hari,5,12,2,0,5,6,Low,Low
+Image,Promotion,Pagi Hari,5,9,4,0,5,8,Medium,Medium
+Video,Product Benefit,Pagi Hari,5,10,5,1,5,3,Medium,Low
+Image,Promotion,Pagi Hari,5,10,6,1,5,15,Low,Low
+Image,Product Benefit,Pagi Hari,5,10,0,0,5,3,Medium,Low
+Image,Product Benefit,Sore Hari,5,15,0,0,7,8,Medium,Low
+Image,Product Benefit,Siang Hari,5,11,1,0,5,12,Medium,Low
+Video,Product Benefit,Siang Hari,5,12,3,0,7,8,High,Medium
+Image,Promotion,Pagi Hari,5,10,4,0,5,3,Low,Low
+Image,Product Benefit,Pagi Hari,5,10,0,0,5,12,Low,Low
+Image,Product Benefit,Pagi Hari,5,10,1,0,4,10,Low,Low
+Image,Information,Sore Hari,5,15,2,0,4,12,Medium,Low
+Image,Product Benefit,Pagi Hari,5,9,4,0,6,14,Low,Low
+Image,Product Benefit,Pagi Hari,5,9,5,1,4,12,Medium,Medium
+Image,Product Benefit,Pagi Hari,5,9,6,1,3,15,Medium,Medium
+Image,Information,Menjelang Petang,5,18,4,0,4,18,Low,Low
+Image,Information,Menjelang Petang,6,18,4,0,5,18,High,Low
+Image,Greeting,Pagi Hari,6,8,0,0,3,15,High,High
+Image,Information,Malam Hari,6,19,3,0,6,15,Medium,Medium
+Image,Promotion,Pagi Hari,6,10,4,0,3,9,Low,Low
+Image,Greeting,Sore Hari,7,14,6,1,3,23,High,High
+Image,Promotion,Sore Hari,7,15,5,1,3,18,High,High
+Image,Product Benefit,Siang Hari,7,12,5,1,8,11,Medium,Medium
+Image,Promotion,Menjelang Petang,8,18,0,0,4,19,Medium,Medium
+Image,Promotion,Pagi Hari,8,9,1,0,3,8,Medium,Low
+Image,Promotion,Menjelang Petang,8,18,2,0,5,3,Low,Medium
+Image,Product Benefit,Pagi Hari,8,8,4,0,6,12,Medium,Low
+Image,Product Benefit,Pagi Hari,8,9,2,0,7,4,High,Low
+Video,Promotion,Pagi Hari,8,10,4,0,6,8,High,High
+Image,Promotion,Siang Hari,8,13,5,1,5,4,Medium,Medium
+Image,Promotion,Sore Hari,8,16,1,0,8,6,Medium,High
+Image,Product Benefit,Sore Hari,8,16,2,0,4,9,Low,Low
+Image,Promotion,Pagi Hari,8,8,3,0,4,14,Low,Medium
+Image,Product Benefit,Pagi Hari,8,9,5,1,6,4,Low,Medium
+Image,Product Benefit,Malam Hari,8,19,5,1,7,12,Low,Medium
+Image,Literasi Education,Sore Hari,9,16,1,0,1,4,High,High
+Image,Greeting,Siang Hari,9,13,2,0,3,23,High,High
+Image,Quiz,Malam Hari,9,20,3,0,13,7,High,Medium
+Image,Product Benefit,Malam Hari,9,20,1,0,8,8,High,Medium
+Image,Quiz,Siang Hari,9,12,2,0,4,15,High,High
+Image,Information,Siang Hari,9,12,3,0,4,7,High,Medium
+Image,Information,Siang Hari,9,11,4,0,3,7,High,High
+Image,Competition,Sore Hari,9,15,4,0,7,7,High,Low
+Image,Promotion,Malam Hari,9,20,4,0,4,7,High,Low
+Image,Quiz,Pagi Hari,9,9,5,1,7,7,High,Low
+Image,Quiz,Pagi Hari,9,9,1,0,4,15,High,High
+Image,Quiz,Malam Hari,9,20,1,0,7,7,High,Low
+Image,Competition,Pagi Hari,9,9,2,0,5,11,High,High
+Image,Information,Malam Hari,9,19,0,0,4,7,High,Medium
+Image,Quiz,Pagi Hari,9,10,1,0,4,15,High,High
+Image,Literasi Education,Malam Hari,9,20,1,0,4,16,Medium,Medium
+Image,Promotion,Siang Hari,9,13,3,0,4,17,Low,Medium
+Image,Competition,Malam Hari,9,20,3,0,4,20,Medium,High
+Image,Product Benefit,Siang Hari,9,11,5,1,7,4,Low,Medium
+Image,Product Benefit,Malam Hari,9,20,0,0,4,16,Low,Low
+Image,Product Benefit,Pagi Hari,10,8,0,0,4,10,Low,Low
+Image,Product Benefit,Sore Hari,10,15,0,0,4,9,Low,Low
+Video,Financial Education,Malam Hari,10,20,0,0,5,18,Low,Medium
+Image,Financial Education,Malam Hari,10,20,1,0,5,4,Medium,High
+Image,Product Benefit,Pagi Hari,10,9,2,0,5,12,Medium,Medium
+Video,Product Benefit,Pagi Hari,10,9,4,0,5,3,Medium,Medium
+Image,Product Benefit,Pagi Hari,10,9,5,1,7,12,Low,Low
+Image,Security Awareness,Pagi Hari,10,9,0,0,5,7,Medium,Medium
+Image,Quiz,Malam Hari,10,19,0,0,5,12,High,High
+Image,Product Benefit,Pagi Hari,10,9,1,0,4,6,Low,Low
+Image,Product Benefit,Pagi Hari,10,8,2,0,4,16,Low,Low
+Image,Information,Pagi Hari,10,9,3,0,6,18,Low,Low
+Image,Quiz,Sore Hari,10,16,3,0,5,12,High,Medium
+Image,Product Benefit,Pagi Hari,10,9,4,0,4,12,Low,Low
+Image,Greeting,Malam Hari,10,19,6,1,7,19,High,Medium
+Image,Product Benefit,Pagi Hari,10,9,1,0,4,11,Low,Low
+Image,Product Benefit,Pagi Hari,10,9,4,0,4,18,Low,Medium
+Image,Promotion,Malam Hari,10,20,1,0,6,14,Medium,Medium
+Image,Information,Sore Hari,10,16,2,0,5,12,Low,Low
+Image,Product Benefit,Sore Hari,11,14,4,0,4,16,Low,Low
+Image,Information,Pagi Hari,11,9,5,1,7,18,Medium,Medium
+Image,Promotion,Malam Hari,11,20,4,0,6,4,High,Medium
+Image,Security Awareness,Malam Hari,11,20,0,0,6,7,High,High
+Image,Event & Sponsorship,Malam Hari,11,20,1,0,4,8,High,High
+Image,Promotion,Malam Hari,11,20,2,0,3,5,Low,High
+Image,Product Benefit,Menjelang Petang,11,18,3,0,6,4,Low,High
+Image,Product Benefit,Pagi Hari,11,8,4,0,5,10,Low,Low
+Video,Promotion,Pagi Hari,11,8,5,1,8,8,High,High
+Image,Promotion,Pagi Hari,11,9,6,1,5,3,Medium,High
+Video,Promotion,Malam Hari,11,20,2,0,4,6,Low,High
+Image,Information,Pagi Hari,11,9,1,0,5,12,Low,Low
+Image,Product Benefit,Pagi Hari,11,9,4,0,6,4,Medium,Low
+Image,Promotion,Malam Hari,12,20,0,0,4,8,Medium,Low
+Image,Promotion,Siang Hari,12,12,1,0,6,8,Medium,Low
+Image,Quiz,Siang Hari,12,13,3,0,7,11,High,High
+Image,Product Benefit,Siang Hari,12,11,4,0,4,6,Low,Low
+Video,Product Benefit,Siang Hari,12,13,6,1,6,4,High,Medium
+Image,Product Benefit,Sore Hari,12,17,0,0,4,6,High,Medium
+Image,Quiz,Siang Hari,12,12,1,0,5,16,High,High
+Image,Product Benefit,Sore Hari,12,14,3,0,6,16,High,Medium
+Image,Product Benefit,Sore Hari,12,16,4,0,8,6,Medium,Medium
+Image,Product Benefit,Pagi Hari,12,6,5,1,6,12,Medium,Medium
+Image,Product Benefit,Malam Hari,12,19,0,0,4,15,Low,Low
+Image,Product Benefit,Menjelang Petang,12,18,2,0,6,12,High,Low
+Image,Product Benefit,Pagi Hari,12,9,4,0,4,4,Low,Low
+Image,Information,Menjelang Petang,12,18,4,0,4,19,Medium,Low
+Video,Product Benefit,Pagi Hari,12,9,5,1,10,4,Medium,Low
+Image,Security Awareness,Pagi Hari,12,9,6,1,5,12,Medium,Low
+Image,Quiz,Pagi Hari,12,9,0,0,4,11,High,High
+Image,Quiz,Sore Hari,12,16,4,0,4,15,Medium,Low
+Video,Product Benefit,Menjelang Petang,12,18,4,0,5,10,Medium,Medium
+Image,Security Awareness,Pagi Hari,12,9,5,1,4,19,Low,Low
+Image,Information,Malam Hari,12,19,6,1,3,16,Low,Low
+Video,Product Benefit,Siang Hari,12,13,0,0,5,12,High,High
+Image,Literasi Education,Pagi Hari,12,9,1,0,5,20,Low,High
+Image,Security Awareness,Sore Hari,1,14,5,1,6,4,Medium,Low
+Image,Product Benefit,Menjelang Petang,1,18,4,0,7,12,Medium,Low
+Image,Product Benefit,Menjelang Petang,1,18,1,0,7,12,Low,Low
+Image,Product Benefit,Pagi Hari,1,9,4,0,6,11,Medium,Low
+Image,Promotion,Pagi Hari,1,9,4,0,6,11,High,Low
+Video,Security Awareness,Pagi Hari,1,9,5,1,4,18,High,High
+Image,Product Benefit,Menjelang Petang,1,18,3,0,8,4,High,High
+Image,Product Benefit,Sore Hari,1,15,4,0,6,10,Medium,Low
+Image,Product Benefit,Pagi Hari,2,9,4,0,5,8,Low,Low
+Image,Quiz,Pagi Hari,2,9,6,1,5,4,High,High
+Image,Quiz,Pagi Hari,2,10,3,0,6,15,High,Medium
+Image,Product Benefit,Sore Hari,2,15,4,0,5,14,Low,Low
+Video,Security Awareness,Pagi Hari,2,9,0,0,4,18,High,High
+Image,Promotion,Pagi Hari,2,9,1,0,4,4,Low,Low
+Image,Information,Sore Hari,2,15,4,0,6,9,Low,Low
+Video,Product Benefit,Pagi Hari,2,9,5,1,5,4,High,High
+Image,Product Benefit,Pagi Hari,2,9,6,1,4,7,Low,Low
+Image,Security Awareness,Pagi Hari,2,9,0,0,5,18,High,High
+Image,Product Benefit,Pagi Hari,2,9,1,0,5,4,Low,Low
+Image,Promotion,Pagi Hari,2,9,2,0,4,4,Low,Low
+Image,Promotion,Pagi Hari,2,9,4,0,6,18,Low,Low
+Video,Greeting,Sore Hari,2,14,4,0,3,8,High,Low
+Image,Promotion,Pagi Hari,3,9,5,1,4,8,Medium,Medium
+Video,Security Awareness,Sore Hari,3,15,0,0,6,18,High,High
+Image,Product Benefit,Siang Hari,3,11,1,0,4,14,Medium,Medium
+Image,Competition,Malam Hari,3,20,2,0,6,14,High,Low
+Image,Promotion,Pagi Hari,3,9,3,0,4,17,Medium,Low
+Image,Product Benefit,Pagi Hari,3,9,4,0,4,8,Medium,Medium
+Video,Product Benefit,Pagi Hari,3,9,5,1,3,4,High,High
+Image,Quiz,Siang Hari,3,12,0,0,8,18,High,High
+Image,Quiz,Siang Hari,3,11,3,0,4,15,Medium,High
+Video,Security Awareness,Menjelang Petang,3,18,3,0,8,11,Medium,Low
+Video,Product Benefit,Menjelang Petang,3,18,4,0,6,4,High,High
+Video,Product Benefit,Menjelang Petang,3,18,5,1,5,4,Medium,Medium
+Image,Event & Sponsorship,Pagi Hari,3,9,6,1,5,8,High,Low
+Image,Promotion,Siang Hari,3,12,1,0,4,3,Low,Low
+Image,Product Benefit,Siang Hari,3,12,2,0,1,14,Low,High
+Video,Event & Sponsorship,Sore Hari,3,16,2,0,5,8,High,High
+Image,Security Awareness,Malam Hari,3,21,2,0,5,8,High,High
+Video,Event & Sponsorship,Menjelang Petang,3,18,3,0,6,8,Medium,High
+Video,Event & Sponsorship,Siang Hari,3,12,6,1,4,8,Medium,Medium
+Video,Event & Sponsorship,Malam Hari,3,20,1,0,5,8,Medium,High
+Image,Promotion,Menjelang Petang,3,18,2,0,3,5,Low,Low
+Image,Quiz,Menjelang Petang,3,18,3,0,6,12,High,High
+Image,Product Benefit,Menjelang Petang,3,18,5,1,4,14,Low,High
+Image,Product Benefit,Siang Hari,3,12,0,0,5,11,Medium,High
+Image,Product Benefit,Menjelang Petang,4,18,3,0,4,14,Medium,High
+Image,Competition,Menjelang Petang,4,18,4,0,6,14,High,Medium
+Video,Literasi Education,Malam Hari,4,19,4,0,2,8,High,Low
+Image,Product Benefit,Malam Hari,4,3,6,1,5,11,Medium,High
+Video,Information,Pagi Hari,4,10,2,0,3,18,High,High
+Video,Greeting,Menjelang Petang,4,18,4,0,5,18,High,High
+Image,Product Benefit,Menjelang Petang,4,18,5,1,4,15,High,High
+Image,Quiz,Sore Hari,4,16,1,0,7,11,High,High
+Image,Quiz,Siang Hari,4,13,3,0,3,15,High,High
+Image,Information,Malam Hari,5,2,3,0,3,20,Medium,Low
+Image,Greeting,Malam Hari,5,2,3,0,3,10,Medium,Low
+Image,Greeting,Pagi Hari,5,10,4,0,3,24,Low,High
+Image,Product Benefit,Siang Hari,5,12,4,0,7,11,Medium,Medium
+Video,Product Benefit,Malam Hari,5,19,1,0,6,11,Medium,High
+Image,Announcement,Malam Hari,5,21,4,0,3,20,Medium,Low
+Image,Security Awareness,Siang Hari,5,12,6,1,7,18,Low,Low
+Image,Greeting,Pagi Hari,5,7,0,0,3,16,Low,Low
+Image,Security Awareness,Siang Hari,5,12,0,0,5,18,Low,Low
+Image,Security Awareness,Siang Hari,5,12,1,0,6,18,Low,Low
+Image,Information,Pagi Hari,5,10,4,0,3,10,Medium,Low
+Image,Information,Siang Hari,5,12,5,1,3,14,High,Low
+Image,Greeting,Sore Hari,5,14,5,1,3,19,Low,Medium
+Image,Greeting,Pagi Hari,5,8,1,0,2,25,Medium,Medium
+Image,Financial Education,Menjelang Petang,5,18,2,0,6,9,Medium,Low
+Image,Financial Education,Malam Hari,5,21,1,0,4,17,High,Low
+Image,Announcement,Malam Hari,5,21,2,0,3,20,Low,Low
+Image,Greeting,Pagi Hari,5,7,3,0,3,27,Low,Medium
+Image,Information,Sore Hari,5,15,3,0,4,14,Low,Low
+Image,Security Awareness,Siang Hari,5,13,4,0,5,18,Low,Low
+Image,Security Awareness,Malam Hari,5,21,5,1,4,18,Low,Medium
+Image,Greeting,Pagi Hari,6,8,6,1,3,20,Medium,Low
+Image,Greeting,Siang Hari,6,12,6,1,7,10,Medium,Medium
+Image,Product Benefit,Menjelang Petang,6,18,0,0,4,16,Medium,High
+Image,Promotion,Siang Hari,6,12,1,0,4,3,Low,Medium
+Image,Promotion,Malam Hari,6,19,2,0,4,9,Low,Low
+Image,Announcement,Sore Hari,6,17,3,0,3,20,Low,Low
+Image,Product Benefit,Malam Hari,6,19,3,0,6,8,Medium,Medium
+Image,Greeting,Pagi Hari,6,6,4,0,3,19,Medium,Low
+Image,Information,Sore Hari,6,17,4,0,2,15,High,High
+Image,Information,Siang Hari,6,12,5,1,3,7,Low,Low
+Video,Security Awareness,Sore Hari,6,16,5,1,5,18,High,Medium
+Image,Security Awareness,Siang Hari,6,12,0,0,5,18,Low,Low
+Image,Greeting,Malam Hari,6,20,1,0,2,27,Low,Medium
+Video,Product Benefit,Menjelang Petang,6,18,2,0,8,16,High,Medium
+Image,Greeting,Malam Hari,6,21,2,0,3,9,High,Medium
+Image,Security Awareness,Pagi Hari,6,9,3,0,4,18,Medium,Medium
+Image,Product Benefit,Menjelang Petang,6,18,4,0,4,18,Low,Medium
+Image,Information,Siang Hari,6,11,5,1,2,18,Low,Low
+Image,Promotion,Siang Hari,6,12,5,1,4,8,Medium,Low
+Image,Literasi Education,Siang Hari,6,12,6,1,6,12,Medium,Low
+Image,Information,Pagi Hari,6,9,0,0,3,4,Low,Low
+Image,Product Benefit,Menjelang Petang,6,18,0,0,4,16,Low,Low
+Image,Product Benefit,Malam Hari,6,21,1,0,7,10,Low,Medium
+Image,Financial Education,Menjelang Petang,6,18,3,0,4,15,Low,Medium
+Image,Greeting,Pagi Hari,6,7,4,0,3,23,Medium,Medium
+Image,Announcement,Pagi Hari,6,7,4,0,3,20,Low,Low
+Image,Financial Education,Malam Hari,6,22,4,0,5,6,Low,Medium
+Image,Product Benefit,Siang Hari,6,13,5,1,5,12,Medium,Medium
+Image,Product Benefit,Sore Hari,6,14,0,0,5,12,Low,Low
+Image,Security Awareness,Malam Hari,6,20,0,0,5,18,Medium,Low
+Image,Greeting,Pagi Hari,7,8,1,0,3,19,Medium,High
+Image,Greeting,Pagi Hari,7,8,1,0,3,19,Low,Medium
+Image,Greeting,Pagi Hari,7,8,1,0,3,19,Low,Medium
+Image,Greeting,Pagi Hari,7,9,1,0,4,19,Low,Medium
+Image,Greeting,Sore Hari,7,15,1,0,4,19,Medium,High
+Image,Information,Menjelang Petang,7,18,1,0,3,16,High,Medium
+Image,Product Benefit,Malam Hari,7,20,3,0,6,15,Medium,Low
+Image,Greeting,Sore Hari,7,17,5,1,3,14,Medium,Medium
+Image,Greeting,Menjelang Petang,7,18,5,1,3,23,High,High
+Image,Product Benefit,Malam Hari,7,19,5,1,5,12,Medium,Low
+Image,Product Benefit,Malam Hari,7,19,0,0,8,3,Medium,High
+Image,Information,Malam Hari,7,19,4,0,3,7,Medium,Low
+Image,Greeting,Siang Hari,7,13,5,1,3,22,Low,High
+Image,Product Benefit,Malam Hari,7,20,5,1,4,18,Medium,High
+Image,Information,Pagi Hari,7,9,2,0,3,5,Medium,Medium
+Image,Announcement,Pagi Hari,7,9,2,0,3,22,Medium,Medium
+Image,Greeting,Pagi Hari,7,10,3,0,3,14,Medium,High
+Image,Product Benefit,Malam Hari,7,20,6,1,7,8,Medium,High
+Image,Greeting,Siang Hari,7,13,2,0,3,18,Low,High
+Image,Product Benefit,Malam Hari,7,20,4,0,6,12,High,Medium
+Image,Event & Sponsorship,Pagi Hari,7,9,6,1,1,16,High,High
+Image,Promotion,Malam Hari,7,20,1,0,5,15,Medium,Low
+Image,Announcement,Siang Hari,7,12,2,0,3,11,Medium,Low
+Image,Promotion,Malam Hari,7,20,2,0,5,9,Low,Medium
+Image,Financial Education,Sore Hari,7,15,3,0,2,8,Medium,High
+Image,Promotion,Sore Hari,7,17,3,0,3,8,Low,Medium
+Image,Product Benefit,Sore Hari,8,15,4,0,8,6,Medium,Low
+Image,Information,Malam Hari,8,22,4,0,4,14,Low,Low
+Image,Product Benefit,Siang Hari,8,12,5,1,9,4,High,Medium
+Image,Security Awareness,Malam Hari,8,19,0,0,5,18,High,Low
+Image,Promotion,Malam Hari,8,20,1,0,5,14,Medium,Low
+Video,Event & Sponsorship,Siang Hari,8,11,5,1,3,21,High,High
+Image,Information,Malam Hari,8,23,3,0,3,7,Low,Low
+Image,Promotion,Malam Hari,8,20,4,0,5,13,Medium,Medium
+Image,Information,Pagi Hari,8,9,5,1,3,4,Low,Low
+Image,Announcement,Siang Hari,8,11,5,1,3,20,Low,Low
+Image,Product Benefit,Malam Hari,8,20,5,1,6,15,Medium,Low
+Image,Greeting,Siang Hari,8,13,6,1,3,6,Medium,Medium
+Video,Greeting,Sore Hari,8,17,6,1,3,6,High,High
+Video,Greeting,Sore Hari,8,17,6,1,3,6,High,High
+Image,Promotion,Malam Hari,8,20,6,1,5,12,Medium,Medium
+Image,Promotion,Malam Hari,8,20,1,0,4,18,Medium,High
+Image,Product Benefit,Malam Hari,8,20,2,0,5,14,Medium,High
+Image,Promotion,Malam Hari,8,20,3,0,3,14,Medium,High
+Image,Product Benefit,Malam Hari,8,20,4,0,3,9,Medium,Medium
+Image,Information,Sore Hari,8,16,4,0,3,11,Medium,Low
+Image,Information,Sore Hari,8,16,4,0,3,30,Low,Low
+Image,Product Benefit,Malam Hari,8,20,4,0,7,4,Medium,Medium
+Image,Product Benefit,Malam Hari,9,20,0,0,1,5,Low,Medium
+Image,Product Benefit,Malam Hari,9,20,2,0,5,4,Low,High
+Image,Greeting,Pagi Hari,9,10,3,0,3,23,High,Low
+Image,Announcement,Menjelang Petang,9,18,3,0,3,19,Low,Low
+Image,Promotion,Malam Hari,9,20,3,0,5,4,Low,Low
+Image,Greeting,Siang Hari,9,11,4,0,3,24,Medium,Medium
+Image,Financial Education,Pagi Hari,9,8,0,0,2,14,Medium,High
+Image,Competition,Pagi Hari,9,9,0,0,5,23,High,High
+Image,Product Benefit,Sore Hari,9,14,0,0,8,16,Low,Low
+Video,Promotion,Malam Hari,9,20,3,0,7,14,High,High
+Image,Product Benefit,Malam Hari,9,20,4,0,4,17,Medium,Medium
+Image,Information,Malam Hari,9,23,4,0,3,15,Low,Low
+Video,Security Awareness,Sore Hari,9,17,5,1,8,17,High,High
+Video,Security Awareness,Sore Hari,9,14,6,1,8,18,High,High
+Image,Information,Pagi Hari,9,8,1,0,3,4,Medium,Low
+Image,Competition,Malam Hari,9,19,2,0,6,23,High,Medium
+Image,Information,Pagi Hari,9,10,3,0,3,6,Medium,Low
+Image,Financial Education,Malam Hari,9,19,1,0,6,14,Medium,Medium
+Image,Greeting,Pagi Hari,9,10,4,0,3,15,High,Low
+Image,Information,Sore Hari,9,14,4,0,1,4,High,High
+Image,Information,Menjelang Petang,9,18,0,0,3,11,High,Low
+Image,Product Benefit,Malam Hari,9,19,0,0,6,7,High,Low
+Image,Greeting,Pagi Hari,10,10,2,0,3,24,Medium,Medium
+Image,Product Benefit,Siang Hari,10,12,2,0,4,8,Medium,Medium
+Image,Product Benefit,Malam Hari,10,19,3,0,5,7,High,Low
+Image,Promotion,Malam Hari,10,19,4,0,6,16,Medium,Low
+Image,Greeting,Siang Hari,10,13,6,1,3,13,Medium,Medium
+Image,Information,Malam Hari,10,19,1,0,8,8,High,Low
+Image,Product Benefit,Malam Hari,10,19,2,0,8,15,High,Low
+Video,Security Awareness,Malam Hari,10,19,6,1,8,10,High,Medium
+Image,Promotion,Malam Hari,10,19,0,0,6,6,Low,Low
+Image,Product Benefit,Malam Hari,10,19,2,0,7,19,High,Medium
+Image,Literasi Education,Siang Hari,10,11,3,0,5,13,High,High
+Image,Information,Sore Hari,10,16,3,0,3,4,Medium,Medium
+Image,Product Benefit,Siang Hari,10,13,4,0,5,4,High,Medium
+Image,Promotion,Malam Hari,10,19,4,0,5,6,Medium,High
+Video,Security Awareness,Siang Hari,10,13,5,1,9,9,High,Medium
+Image,Greeting,Sore Hari,10,15,0,0,3,14,Medium,High
+Image,Product Benefit,Malam Hari,10,19,0,0,5,8,Medium,Medium
+Image,Information,Malam Hari,10,21,4,0,3,19,High,Low
+Image,Product Benefit,Malam Hari,10,19,2,0,8,4,Medium,High
+Image,Product Benefit,Siang Hari,10,13,3,0,7,12,Medium,High
+Image,Event & Sponsorship,Siang Hari,10,11,4,0,9,11,Medium,Medium
+Image,Promotion,Siang Hari,10,13,4,0,5,12,Medium,Low
+Image,Information,Siang Hari,11,13,5,1,5,11,Medium,Low
+Image,Event & Sponsorship,Sore Hari,11,14,5,1,4,20,High,Medium
+Image,Greeting,Malam Hari,11,21,0,0,3,15,High,Medium
+Image,Greeting,Pagi Hari,11,9,1,0,3,4,High,High
+Video,Greeting,Siang Hari,11,11,1,0,3,23,High,High
+Image,Greeting,Siang Hari,11,11,0,0,3,13,Medium,High
+Image,Event & Sponsorship,Sore Hari,11,16,2,0,6,16,High,Medium
+Image,Security Awareness,Malam Hari,11,19,3,0,5,18,Medium,Medium
+Image,Information,Malam Hari,11,19,4,0,6,11,Low,High
+Image,Promotion,Siang Hari,11,13,5,1,4,16,Medium,Medium
+Image,Product Benefit,Malam Hari,11,19,0,0,5,16,Medium,High
+Image,Information,Malam Hari,11,22,0,0,3,4,Medium,Medium
+Video,Information,Sore Hari,11,17,1,0,14,24,Medium,Low
+Image,Promotion,Malam Hari,11,22,2,0,4,16,Medium,High
+Image,Promotion,Siang Hari,11,12,3,0,5,15,Medium,High
+Video,Event & Sponsorship,Malam Hari,11,20,3,0,2,16,High,High
+Image,Product Benefit,Malam Hari,11,19,0,0,5,9,Medium,Medium
+Image,Product Benefit,Malam Hari,11,19,1,0,4,10,Medium,Medium
+Image,Announcement,Menjelang Petang,11,18,2,0,3,20,High,Low
+Image,CSR,Malam Hari,11,20,2,0,3,17,High,Low
+Image,CSR,Pagi Hari,11,9,3,0,8,17,High,Low
+Image,Product Benefit,Malam Hari,11,19,3,0,5,7,Medium,High
+Image,Information,Sore Hari,11,15,5,1,3,11,High,Medium
+Image,Information,Sore Hari,11,16,5,1,3,11,High,Medium
+Image,Information,Malam Hari,11,23,5,1,3,10,High,Medium
+Image,CSR,Sore Hari,11,14,6,1,3,17,High,High
+Image,Information,Sore Hari,11,14,6,1,3,11,High,High
+Image,Information,Malam Hari,12,19,1,0,5,16,High,High
+Video,CSR,Malam Hari,12,21,3,0,7,17,High,High
+Image,CSR,Siang Hari,12,11,4,0,6,17,High,High
+Video,Event & Sponsorship,Siang Hari,12,12,5,1,6,16,High,High
+Image,Greeting,Pagi Hari,12,10,0,0,3,19,High,High
+Image,Quiz,Malam Hari,12,19,0,0,7,16,High,High
+Image,Information,Malam Hari,12,23,1,0,3,24,High,High
+Image,Product Benefit,Malam Hari,12,20,2,0,3,4,High,High
+Image,Quiz,Malam Hari,12,19,3,0,5,15,High,High
+Image,Information,Siang Hari,12,11,4,0,3,10,High,High
+Image,Promotion,Malam Hari,12,19,4,0,6,5,High,High
+Image,Financial Education,Siang Hari,12,12,6,1,4,13,High,High
+Image,Quiz,Malam Hari,12,19,0,0,7,16,High,High
+Image,Information,Sore Hari,12,14,1,0,3,24,High,High
+Image,Information,Sore Hari,12,17,1,0,5,17,High,High
+Image,Information,Malam Hari,12,22,3,0,3,7,Medium,High
+Image,Greeting,Pagi Hari,12,9,4,0,3,24,High,Medium
+Image,Quiz,Sore Hari,12,17,4,0,5,15,High,High
+Video,Security Awareness,Siang Hari,12,12,5,1,3,18,High,High
+Image,Information,Siang Hari,12,11,6,1,9,6,Medium,High
+Image,Greeting,Malam Hari,12,19,0,0,3,8,High,High
+Image,Information,Sore Hari,12,17,2,0,1,6,High,High
+Image,Security Awareness,Malam Hari,12,19,2,0,5,18,Medium,Medium
+Video,Security Awareness,Siang Hari,12,12,3,0,3,18,High,High
+Video,Greeting,Menjelang Petang,12,18,3,0,3,10,High,High
+Image,Greeting,Malam Hari,12,22,4,0,3,19,High,High
+Image,Information,Pagi Hari,12,6,5,1,3,8,High,High
+Video,Security Awareness,Siang Hari,12,12,5,1,3,18,High,High
+Image,Security Awareness,Siang Hari,12,13,6,1,5,18,High,High
+Image,Quiz,Malam Hari,12,19,0,0,7,16,High,High
+Image,Announcement,Sore Hari,12,15,1,0,3,16,High,Low
